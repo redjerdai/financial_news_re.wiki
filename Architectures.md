@@ -1,0 +1,1 @@
+Here go all architectures used in the project
