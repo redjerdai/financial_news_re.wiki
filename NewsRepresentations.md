@@ -1,0 +1,1 @@
+Here go all news' representations
